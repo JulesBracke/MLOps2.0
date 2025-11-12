@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/ieman/Desktop/CTAI/Year%203/MLOps/Lab/Lab2/MLOps2.0/mlruns/588063764073132939/321a410f40a646958df99c3c32bed985/artifacts
+end_time: 1762875472977
+entry_point_name: ''
+experiment_id: '588063764073132939'
+lifecycle_stage: active
+run_id: 321a410f40a646958df99c3c32bed985
+run_name: shivering-kit-265
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762875470736
+status: 3
+tags: []
+user_id: ieman

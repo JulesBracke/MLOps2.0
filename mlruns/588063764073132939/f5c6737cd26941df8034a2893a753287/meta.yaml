@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/ieman/Desktop/CTAI/Year%203/MLOps/Lab/Lab2/MLOps2.0/mlruns/588063764073132939/f5c6737cd26941df8034a2893a753287/artifacts
+end_time: 1762875290684
+entry_point_name: ''
+experiment_id: '588063764073132939'
+lifecycle_stage: active
+run_id: f5c6737cd26941df8034a2893a753287
+run_name: capable-fawn-197
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762875282260
+status: 3
+tags: []
+user_id: ieman

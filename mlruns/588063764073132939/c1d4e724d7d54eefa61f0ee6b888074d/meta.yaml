@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/ieman/Desktop/CTAI/Year%203/MLOps/Lab/Lab2/MLOps2.0/mlruns/588063764073132939/c1d4e724d7d54eefa61f0ee6b888074d/artifacts
+end_time: 1762876816174
+entry_point_name: ''
+experiment_id: '588063764073132939'
+lifecycle_stage: active
+run_id: c1d4e724d7d54eefa61f0ee6b888074d
+run_name: unique-stag-982
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762876812623
+status: 3
+tags: []
+user_id: ieman

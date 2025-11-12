@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/ieman/Desktop/CTAI/Year%203/MLOps/Lab/Lab2/MLOps2.0/mlruns/588063764073132939/models/m-778f49c57a464eccbdf9fe9020a98265/artifacts
+creation_timestamp: 1762875282525
+experiment_id: '588063764073132939'
+last_updated_timestamp: 1762875288623
+model_id: m-778f49c57a464eccbdf9fe9020a98265
+model_type: null
+name: model
+source_run_id: f5c6737cd26941df8034a2893a753287
+status: 2
+status_message: null

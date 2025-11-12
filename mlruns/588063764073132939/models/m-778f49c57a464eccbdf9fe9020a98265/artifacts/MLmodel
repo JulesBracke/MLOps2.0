@@ -1,0 +1,40 @@
+artifact_path: file:///c:/Users/ieman/Desktop/CTAI/Year%203/MLOps/Lab/Lab2/MLOps2.0/mlruns/588063764073132939/models/m-778f49c57a464eccbdf9fe9020a98265/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.11
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+is_signature_from_type_hint: false
+mlflow_version: 3.6.0
+model_id: m-778f49c57a464eccbdf9fe9020a98265
+model_size_bytes: 2294576
+model_uuid: m-778f49c57a464eccbdf9fe9020a98265
+prompts: null
+run_id: f5c6737cd26941df8034a2893a753287
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "age", "required": true}, {"type": "double",
+    "name": "years_at_company", "required": true}, {"type": "double", "name": "salary",
+    "required": true}, {"type": "double", "name": "job_level", "required": true},
+    {"type": "double", "name": "num_projects", "required": true}, {"type": "double",
+    "name": "avg_monthly_hours", "required": true}, {"type": "double", "name": "last_performance_score",
+    "required": true}, {"type": "double", "name": "distance_from_home", "required":
+    true}, {"type": "string", "name": "gender", "required": true}, {"type": "string",
+    "name": "ethnicity", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int32", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-11-11 15:34:42.578764'

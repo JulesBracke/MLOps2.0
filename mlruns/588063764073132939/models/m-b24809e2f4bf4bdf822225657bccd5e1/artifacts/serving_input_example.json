@@ -1,0 +1,30 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "age",
+      "years_at_company",
+      "salary",
+      "job_level",
+      "num_projects",
+      "avg_monthly_hours",
+      "last_performance_score",
+      "distance_from_home",
+      "gender",
+      "ethnicity"
+    ],
+    "data": [
+      [
+        56.0,
+        2.0,
+        75100.0,
+        3.0,
+        6.0,
+        173.0,
+        3.78,
+        11.9,
+        "non-binary",
+        "GroupC"
+      ]
+    ]
+  }
+}
